@@ -5,7 +5,7 @@
 <link>https://github.com/overflowauto/pen-events</link>
 <description>万年筆・文具関連の開催中・開催予定イベント(試験運用)。pubDate は開催開始日。</description>
 <language>ja</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:21:13 +0900</lastBuildDate>
 <item>
 <title>文具女子博2026(2026-12-16〜2026-12-20)</title>
 <link>https://bungujoshi.com/event/bungujoshi2026/</link>
@@ -55,6 +55,14 @@
 <description>2026-12-21 / 取扱店・通販(詳細は公式) / 文具女子博で先行発売された後、12/21から一般発売。クオバディス・ジャパンの発表による。</description>
 </item>
 <item>
+<title>第1回 やまぐち文具マルシェ(2026-12-26)</title>
+<link>https://konkon-park.com/event/event-2106/</link>
+<guid isPermaLink="false">yamaguchi-bungu-marche-2026</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2026-12-26 / 湯田温泉こんこんパーク(山口・山口市) / 10:30〜15:00、入場無料。県内外のクリエイター約30組と県内文具店が出店。</description>
+</item>
+<item>
 <title>手帳収穫祭2026(2026-12-27)</title>
 <link>https://prtimes.jp/main/html/rd/p/000000006.000143738.html</link>
 <guid isPermaLink="false">techo-shukakusai-2026</guid>
@@ -95,12 +103,28 @@
 <description>2027-01-15 〜 2027-01-16 / 栗田商会 名古屋店(愛知・名古屋) / パイロットのペンドクターによる調整。完全予約制。店名・会場は店舗アカウントの投稿による。</description>
 </item>
 <item>
+<title>ペンクリニック(ブングボックス 東京)(2027-01-15〜2027-01-17)</title>
+<link>https://thenibshaper.com/cat/penclinic/</link>
+<guid isPermaLink="false">bungubox-tokyo-nibshaper-clinic-2027-01</guid>
+<pubDate>Fri, 15 Jan 2027 00:00:00 +0900</pubDate>
+<category>clinic</category>
+<description>2027-01-15 〜 2027-01-17 / ブングボックス 東京(東京・神田猿楽町) / ThenibShaperによるペン先調整。</description>
+</item>
+<item>
 <title>セーラー インク工房(カルトレリア新宿店)(2027-01-16)</title>
 <link>https://sailor.co.jp/event/cartoleria-shinjuku_20270116/</link>
 <guid isPermaLink="false">sailor-ink-kobo-shinjuku-2027-01-16</guid>
 <pubDate>Sat, 16 Jan 2027 00:00:00 +0900</pubDate>
 <category>workshop</category>
 <description>2027-01-16 / カルトレリア新宿店(東京) / 11:00〜18:00。インクブレンダー石丸さん担当。オリジナルインク50mlが3,850円。</description>
+</item>
+<item>
+<title>外遊露店in銀座(Pen and message.)(2027-01-16〜2027-01-17)</title>
+<link>https://www.p-n-m.net/?mode=f15</link>
+<guid isPermaLink="false">pnm-gaiyu-roten-ginza-2027</guid>
+<pubDate>Sat, 16 Jan 2027 00:00:00 +0900</pubDate>
+<category>sale</category>
+<description>2027-01-16 〜 2027-01-17 / 美の起原(東京・銀座) / 神戸の万年筆店 Pen and message. の出張販売。</description>
 </item>
 <item>
 <title>2027 神戸文具まつり(2027-01-20)</title>
@@ -149,6 +173,14 @@
 <pubDate>Sun, 28 Feb 2027 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2027-02-28 / Novotel London West(ロンドン・イギリス)</description>
+</item>
+<item>
+<title>&amp;in横浜(Pen and message.)(2027-03-05〜2027-03-07)</title>
+<link>https://www.p-n-m.net/?mode=f15</link>
+<guid isPermaLink="false">pnm-and-in-yokohama-2027</guid>
+<pubDate>Fri, 05 Mar 2027 00:00:00 +0900</pubDate>
+<category>sale</category>
+<description>2027-03-05 〜 2027-03-07 / ギャラリーシミズ(神奈川・横浜) / 神戸の万年筆店 Pen and message. の出張販売。</description>
 </item>
 <item>
 <title>文具女子博in大阪2027(2027-03-10〜2027-03-14)</title>
