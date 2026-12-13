@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:30:00+09:00",
+  "updated_at": "2026-12-14T07:21:13+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -74,6 +74,18 @@
       "note": "文具女子博で先行発売された後、12/21から一般発売。クオバディス・ジャパンの発表による。"
     },
     {
+      "id": "yamaguchi-bungu-marche-2026",
+      "title": "第1回 やまぐち文具マルシェ",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place": "湯田温泉こんこんパーク(山口・山口市)",
+      "country": "JP",
+      "type": "event",
+      "url": "https://konkon-park.com/event/event-2106/",
+      "source_url": "https://x.com/kamisawa_m/status/2132043465257287710",
+      "note": "10:30〜15:00、入場無料。県内外のクリエイター約30組と県内文具店が出店。"
+    },
+    {
       "id": "techo-shukakusai-2026",
       "title": "手帳収穫祭2026",
       "start": "2026-12-27",
@@ -134,6 +146,18 @@
       "note": "パイロットのペンドクターによる調整。完全予約制。店名・会場は店舗アカウントの投稿による。"
     },
     {
+      "id": "bungubox-tokyo-nibshaper-clinic-2027-01",
+      "title": "ペンクリニック(ブングボックス 東京)",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "place": "ブングボックス 東京(東京・神田猿楽町)",
+      "country": "JP",
+      "type": "clinic",
+      "url": "https://thenibshaper.com/cat/penclinic/",
+      "source_url": null,
+      "note": "ThenibShaperによるペン先調整。"
+    },
+    {
       "id": "sailor-ink-kobo-shinjuku-2027-01-16",
       "title": "セーラー インク工房(カルトレリア新宿店)",
       "start": "2027-01-16",
@@ -144,6 +168,18 @@
       "url": "https://sailor.co.jp/event/cartoleria-shinjuku_20270116/",
       "source_url": null,
       "note": "11:00〜18:00。インクブレンダー石丸さん担当。オリジナルインク50mlが3,850円。"
+    },
+    {
+      "id": "pnm-gaiyu-roten-ginza-2027",
+      "title": "外遊露店in銀座(Pen and message.)",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place": "美の起原(東京・銀座)",
+      "country": "JP",
+      "type": "sale",
+      "url": "https://www.p-n-m.net/?mode=f15",
+      "source_url": null,
+      "note": "神戸の万年筆店 Pen and message. の出張販売。"
     },
     {
       "id": "kobe-bungu-matsuri-2027",
@@ -216,6 +252,18 @@
       "url": "https://ukpenshows.co.uk/uk-pen-show-events/london-spring-pen-show/",
       "source_url": null,
       "note": ""
+    },
+    {
+      "id": "pnm-and-in-yokohama-2027",
+      "title": "&in横浜(Pen and message.)",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "place": "ギャラリーシミズ(神奈川・横浜)",
+      "country": "JP",
+      "type": "sale",
+      "url": "https://www.p-n-m.net/?mode=f15",
+      "source_url": null,
+      "note": "神戸の万年筆店 Pen and message. の出張販売。"
     },
     {
       "id": "bungujoshi-osaka-2027",
