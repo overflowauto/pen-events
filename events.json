@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:21:13+09:00",
+  "updated_at": "2026-12-15T07:26:32+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -26,16 +26,28 @@
       "note": "海外の万年筆イベント。会場はチュラーン・パレス・ケンピンスキー。"
     },
     {
-      "id": "nagasawa-umeda-summit-2026-part2",
-      "title": "梅田万年筆サミット2026 第2部",
+      "id": "a-space-walk-2026-winter-tokyo",
+      "title": "A Space Walk 2026 Winter TOKYO - Christmas Party -(宇宙遊泳クリパ)",
       "start": "2026-12-19",
       "end": "2026-12-20",
-      "place": "NAGASAWA 梅田茶屋町店(大阪)",
+      "place": "東京都立産業貿易センター 浜松町館 3階 展示室(東京・浜松町)",
       "country": "JP",
       "type": "event",
-      "url": "https://kobe-nagasawa.co.jp/event-list/fountainpen_summit/",
-      "source_url": "https://x.com/nagasawa_umeda/status/2129835215757668762",
-      "note": "19日10:00〜18:00、20日10:00〜17:00。事前抽選申込制のイベントを含む。"
+      "url": "https://x.com/TonoandLims",
+      "source_url": "https://x.com/penguinkaban/status/2132392653337592228",
+      "note": "Tono & Lims主催。日本・韓国・台湾・アメリカの筆記具メーカーやショップが出展。入場無料。入場方法は主催者SNSで要確認。"
+    },
+    {
+      "id": "korea-munguzeon-2026-winter",
+      "title": "문구전 2026 겨울(文具展 2026冬)",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "place": "KINTEX 第2展示場 6ホール(韓国・高陽市)",
+      "country": "KR",
+      "type": "event",
+      "url": "https://www.kintex.com/web/ko/event/view.do?seq=26080613",
+      "source_url": "https://x.com/ink_your_life/status/2131335986713960499",
+      "note": "12:00〜17:00。韓国のステーショナリー即売会。インク作家のブースもあり。"
     },
     {
       "id": "kurashiki-usagiya-nt-2026",
@@ -50,16 +62,16 @@
       "note": "19日10:00〜18:00、20日10:00〜17:00。"
     },
     {
-      "id": "korea-munguzeon-2026-winter",
-      "title": "문구전 2026 겨울(文具展 2026冬)",
+      "id": "nagasawa-umeda-summit-2026-part2",
+      "title": "梅田万年筆サミット2026 第2部",
       "start": "2026-12-19",
       "end": "2026-12-20",
-      "place": "KINTEX 第2展示場 6ホール(韓国・高陽市)",
-      "country": "KR",
+      "place": "NAGASAWA 梅田茶屋町店(大阪)",
+      "country": "JP",
       "type": "event",
-      "url": "https://www.kintex.com/web/ko/event/view.do?seq=26080613",
-      "source_url": "https://x.com/ink_your_life/status/2131335986713960499",
-      "note": "12:00〜17:00。韓国のステーショナリー即売会。インク作家のブースもあり。"
+      "url": "https://kobe-nagasawa.co.jp/event-list/fountainpen_summit/",
+      "source_url": "https://x.com/nagasawa_umeda/status/2129835215757668762",
+      "note": "19日10:00〜18:00、20日10:00〜17:00。事前抽選申込制のイベントを含む。"
     },
     {
       "id": "paraglass-herbin-2026-general-sale",
