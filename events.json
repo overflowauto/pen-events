@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:26:32+09:00",
+  "updated_at": "2026-12-16T07:22:37+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -170,6 +170,18 @@
       "note": "ThenibShaperによるペン先調整。"
     },
     {
+      "id": "philadelphia-pen-show-2027",
+      "title": "Philadelphia Pen Show 2027",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "place": "Sheraton Philadelphia Downtown(アメリカ・フィラデルフィア)",
+      "country": "US",
+      "type": "event",
+      "url": "https://phillypenshow.com/",
+      "source_url": null,
+      "note": "海外の万年筆ショー。セミナーやワークショップも予定。"
+    },
+    {
       "id": "sailor-ink-kobo-shinjuku-2027-01-16",
       "title": "セーラー インク工房(カルトレリア新宿店)",
       "start": "2027-01-16",
@@ -242,6 +254,18 @@
       "note": "紙もの・文房具の作り手が集まるイベント。ガラスペンとインクの出展もあり。"
     },
     {
+      "id": "california-pen-show-2027",
+      "title": "California Pen Show 2027",
+      "start": "2027-02-18",
+      "end": "2027-02-21",
+      "place": "Torrance Marriott Redondo Beach(アメリカ・カリフォルニア州トーランス)",
+      "country": "US",
+      "type": "event",
+      "url": "https://www.capenshow.com/",
+      "source_url": null,
+      "note": "海外の万年筆ショー。一般入場は金〜日、チケットは事前購入制。"
+    },
+    {
       "id": "germanpenfest-hamburg-2027",
       "title": "GermanPenFest Hamburg 2027",
       "start": "2027-02-20",
@@ -276,6 +300,18 @@
       "url": "https://www.p-n-m.net/?mode=f15",
       "source_url": null,
       "note": "神戸の万年筆店 Pen and message. の出張販売。"
+    },
+    {
+      "id": "baltimore-washington-pen-show-2027",
+      "title": "Baltimore/Washington International Pen Show 2027",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "place": "BWI Airport Marriott(アメリカ・メリーランド州)",
+      "country": "US",
+      "type": "event",
+      "url": "https://baltimorepenshow.com/",
+      "source_url": null,
+      "note": "210以上の出展テーブルがある海外の大型ペンショー。"
     },
     {
       "id": "bungujoshi-osaka-2027",
