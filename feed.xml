@@ -5,7 +5,7 @@
 <link>https://github.com/overflowauto/pen-events</link>
 <description>万年筆・文具関連の開催中・開催予定イベント(試験運用)。pubDate は開催開始日。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:26:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:22:37 +0900</lastBuildDate>
 <item>
 <title>文具女子博2026(2026-12-16〜2026-12-20)</title>
 <link>https://bungujoshi.com/event/bungujoshi2026/</link>
@@ -119,6 +119,14 @@
 <description>2027-01-15 〜 2027-01-17 / ブングボックス 東京(東京・神田猿楽町) / ThenibShaperによるペン先調整。</description>
 </item>
 <item>
+<title>Philadelphia Pen Show 2027(2027-01-15〜2027-01-17)</title>
+<link>https://phillypenshow.com/</link>
+<guid isPermaLink="false">philadelphia-pen-show-2027</guid>
+<pubDate>Fri, 15 Jan 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-01-15 〜 2027-01-17 / Sheraton Philadelphia Downtown(アメリカ・フィラデルフィア) / 海外の万年筆ショー。セミナーやワークショップも予定。</description>
+</item>
+<item>
 <title>セーラー インク工房(カルトレリア新宿店)(2027-01-16)</title>
 <link>https://sailor.co.jp/event/cartoleria-shinjuku_20270116/</link>
 <guid isPermaLink="false">sailor-ink-kobo-shinjuku-2027-01-16</guid>
@@ -167,6 +175,14 @@
 <description>2027-02-12 〜 2027-02-14 / KIITO(兵庫・神戸) / 紙もの・文房具の作り手が集まるイベント。ガラスペンとインクの出展もあり。</description>
 </item>
 <item>
+<title>California Pen Show 2027(2027-02-18〜2027-02-21)</title>
+<link>https://www.capenshow.com/</link>
+<guid isPermaLink="false">california-pen-show-2027</guid>
+<pubDate>Thu, 18 Feb 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-02-18 〜 2027-02-21 / Torrance Marriott Redondo Beach(アメリカ・カリフォルニア州トーランス) / 海外の万年筆ショー。一般入場は金〜日、チケットは事前購入制。</description>
+</item>
+<item>
 <title>GermanPenFest Hamburg 2027(2027-02-20)</title>
 <link>https://www.marktlust.de/en/pages/germanpenfest-hamburg</link>
 <guid isPermaLink="false">germanpenfest-hamburg-2027</guid>
@@ -189,6 +205,14 @@
 <pubDate>Fri, 05 Mar 2027 00:00:00 +0900</pubDate>
 <category>sale</category>
 <description>2027-03-05 〜 2027-03-07 / ギャラリーシミズ(神奈川・横浜) / 神戸の万年筆店 Pen and message. の出張販売。</description>
+</item>
+<item>
+<title>Baltimore/Washington International Pen Show 2027(2027-03-05〜2027-03-07)</title>
+<link>https://baltimorepenshow.com/</link>
+<guid isPermaLink="false">baltimore-washington-pen-show-2027</guid>
+<pubDate>Fri, 05 Mar 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-03-05 〜 2027-03-07 / BWI Airport Marriott(アメリカ・メリーランド州) / 210以上の出展テーブルがある海外の大型ペンショー。</description>
 </item>
 <item>
 <title>文具女子博in大阪2027(2027-03-10〜2027-03-14)</title>
