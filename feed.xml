@@ -5,7 +5,7 @@
 <link>https://github.com/overflowauto/pen-events</link>
 <description>万年筆・文具関連の開催中・開催予定イベント(試験運用)。pubDate は開催開始日。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:22:11 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 07:25:11 +0900</lastBuildDate>
 <item>
 <title>文具女子博2026(2026-12-16〜2026-12-20)</title>
 <link>https://bungujoshi.com/event/bungujoshi2026/</link>
@@ -21,6 +21,14 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2026-12-18 〜 2026-12-20 / イスタンブール(トルコ) / 海外の万年筆イベント。会場はチュラーン・パレス・ケンピンスキー。</description>
+</item>
+<item>
+<title>カヴェコDIY(上野文具 本店)(2026-12-18〜2026-12-20)</title>
+<link>http://www.uebun.ne.jp/</link>
+<guid isPermaLink="false">uenobungu-kaweco-diy-2026-12</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<category>workshop</category>
+<description>2026-12-18 〜 2026-12-20 / 上野文具 本店(栃木・宇都宮) / 本店限定。パーツを選んでカヴェコ スポーツの万年筆を組み立てられる。5170円〜。</description>
 </item>
 <item>
 <title>A Space Walk 2026 Winter TOKYO - Christmas Party -(宇宙遊泳クリパ)(2026-12-19〜2026-12-20)</title>
@@ -205,6 +213,14 @@
 <pubDate>Sat, 20 Feb 2027 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2027-02-20 〜 2027-02-20 / Mozartsäle(ハンブルク・ドイツ) / 11:00〜17:00。</description>
+</item>
+<item>
+<title>:DDD in 高松(590&amp;Co. 出張販売イベント)(2027-02-23〜2027-02-23)</title>
+<link>https://www.590and.co/blog/2026/12/17/100448</link>
+<guid isPermaLink="false">590co-ddd-takamatsu-2027</guid>
+<pubDate>Tue, 23 Feb 2027 00:00:00 +0900</pubDate>
+<category>sale</category>
+<description>2027-02-23 〜 2027-02-23 / マルマルビル 2F(香川・高松市栗林町) / 神戸の文具店590&amp;Co.の出張販売。12:00〜15:00は事前予約制、15:00〜18:00はフリータイム。</description>
 </item>
 <item>
 <title>London Spring Pen Show 2027(2027-02-28〜2027-02-28)</title>
