@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:22:11+09:00",
+  "updated_at": "2026-12-18T07:25:11+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -28,6 +28,20 @@
       "url": "https://penfest.com.tr/",
       "source_url": null,
       "note": "海外の万年筆イベント。会場はチュラーン・パレス・ケンピンスキー。"
+    },
+    {
+      "id": "uenobungu-kaweco-diy-2026-12",
+      "title": "カヴェコDIY(上野文具 本店)",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "place": "上野文具 本店(栃木・宇都宮)",
+      "country": "JP",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "type": "workshop",
+      "url": "http://www.uebun.ne.jp/",
+      "source_url": "https://x.com/UenoBungu/status/2133497787593761190",
+      "note": "本店限定。パーツを選んでカヴェコ スポーツの万年筆を組み立てられる。5170円〜。"
     },
     {
       "id": "a-space-walk-2026-winter-tokyo",
@@ -350,6 +364,20 @@
       "url": "https://www.marktlust.de/en/pages/germanpenfest-hamburg",
       "source_url": null,
       "note": "11:00〜17:00。"
+    },
+    {
+      "id": "590co-ddd-takamatsu-2027",
+      "title": ":DDD in 高松(590&Co. 出張販売イベント)",
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "place": "マルマルビル 2F(香川・高松市栗林町)",
+      "country": "JP",
+      "prefecture": "香川県",
+      "region": "四国",
+      "type": "sale",
+      "url": "https://www.590and.co/blog/2026/12/17/100448",
+      "source_url": "https://x.com/590_co/status/2133368958937927897",
+      "note": "神戸の文具店590&Co.の出張販売。12:00〜15:00は事前予約制、15:00〜18:00はフリータイム。"
     },
     {
       "id": "london-spring-pen-show-2027",
