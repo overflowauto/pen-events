@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:25:11+09:00",
+  "updated_at": "2026-12-19T07:29:56+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -14,6 +14,20 @@
       "url": "https://bungujoshi.com/event/bungujoshi2026/",
       "source_url": "https://x.com/bungujoshi/status/2128773804125991184",
       "note": "10回目の開催。入場チケットはイープラスで事前購入が必要(当日券なし)。12/15にプレミアムタイムあり。"
+    },
+    {
+      "id": "ehime-bungu-festa-2026",
+      "title": "文具フェスタ 2026 inえひめ",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "place": "愛媛県県民文化会館 真珠の間(愛媛・松山)",
+      "country": "JP",
+      "prefecture": "愛媛県",
+      "region": "四国",
+      "type": "event",
+      "url": "https://cloud-pass.jp/project/oWbmhb0cF9",
+      "source_url": "https://x.com/machiraku_/status/2133853357668458791",
+      "note": "セキ株式会社主催の第2回文具イベント。文具メーカーやショップ、クリエイターなど70ブース以上が出店。当日券あり(混雑時は入場制限あり)。"
     },
     {
       "id": "penfest-istanbul-2026",
@@ -42,6 +56,20 @@
       "url": "http://www.uebun.ne.jp/",
       "source_url": "https://x.com/UenoBungu/status/2133497787593761190",
       "note": "本店限定。パーツを選んでカヴェコ スポーツの万年筆を組み立てられる。5170円〜。"
+    },
+    {
+      "id": "sailor-ink-kobo-ancora-ginza-2026-12-19",
+      "title": "セーラー インク工房(アンコーラ銀座本店)",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "place": "アンコーラ銀座本店(東京・銀座)",
+      "country": "JP",
+      "prefecture": "東京都",
+      "region": "関東",
+      "type": "workshop",
+      "url": "https://sailor.co.jp/event/ancora_20261219/",
+      "source_url": null,
+      "note": "インクブレンダー石丸治氏によるオリジナルインク調合イベント。電話予約制。過去作成インクのリピートオーダー会も同時実施。"
     },
     {
       "id": "a-space-walk-2026-winter-tokyo",
@@ -240,20 +268,6 @@
       "note": "海外の万年筆ショー。セミナーやワークショップも予定。"
     },
     {
-      "id": "sailor-ink-kobo-shinjuku-2027-01-16",
-      "title": "セーラー インク工房(カルトレリア新宿店)",
-      "start": "2027-01-16",
-      "end": "2027-01-16",
-      "place": "カルトレリア新宿店(東京)",
-      "country": "JP",
-      "prefecture": "東京都",
-      "region": "関東",
-      "type": "workshop",
-      "url": "https://sailor.co.jp/event/cartoleria-shinjuku_20270116/",
-      "source_url": null,
-      "note": "11:00〜18:00。インクブレンダー石丸さん担当。オリジナルインク50mlが3,850円。"
-    },
-    {
       "id": "umeda-tsutaya-clinic-2027-01-16",
       "title": "ペンクリニック(梅田 蔦屋書店)",
       "start": "2027-01-16",
@@ -280,6 +294,20 @@
       "url": "https://www.p-n-m.net/?mode=f15",
       "source_url": null,
       "note": "神戸の万年筆店 Pen and message. の出張販売。"
+    },
+    {
+      "id": "sailor-ink-kobo-shinjuku-2027-01-16",
+      "title": "セーラー インク工房(カルトレリア新宿店)",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place": "カルトレリア新宿店(東京)",
+      "country": "JP",
+      "prefecture": "東京都",
+      "region": "関東",
+      "type": "workshop",
+      "url": "https://sailor.co.jp/event/cartoleria-shinjuku_20270116/",
+      "source_url": null,
+      "note": "11:00〜18:00。インクブレンダー石丸さん担当。オリジナルインク50mlが3,850円。"
     },
     {
       "id": "kobe-bungu-matsuri-2027",
