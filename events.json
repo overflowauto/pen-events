@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:29:56+09:00",
+  "updated_at": "2026-12-20T07:28:39+09:00",
   "events": [
     {
       "id": "bungujoshi-2026",
@@ -56,20 +56,6 @@
       "url": "http://www.uebun.ne.jp/",
       "source_url": "https://x.com/UenoBungu/status/2133497787593761190",
       "note": "本店限定。パーツを選んでカヴェコ スポーツの万年筆を組み立てられる。5170円〜。"
-    },
-    {
-      "id": "sailor-ink-kobo-ancora-ginza-2026-12-19",
-      "title": "セーラー インク工房(アンコーラ銀座本店)",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "place": "アンコーラ銀座本店(東京・銀座)",
-      "country": "JP",
-      "prefecture": "東京都",
-      "region": "関東",
-      "type": "workshop",
-      "url": "https://sailor.co.jp/event/ancora_20261219/",
-      "source_url": null,
-      "note": "インクブレンダー石丸治氏によるオリジナルインク調合イベント。電話予約制。過去作成インクのリピートオーダー会も同時実施。"
     },
     {
       "id": "a-space-walk-2026-winter-tokyo",
@@ -366,6 +352,20 @@
       "note": "紙もの・文房具の作り手が集まるイベント。ガラスペンとインクの出展もあり。"
     },
     {
+      "id": "hankyu-bungu-hakurankai-2027",
+      "title": "阪急 文具の博覧会2027",
+      "start": "2027-02-16",
+      "end": "2027-02-21",
+      "place": "阪急うめだ本店 9階 催場・10階 スークパーク・スークイベント(大阪・梅田)",
+      "country": "JP",
+      "prefecture": "大阪府",
+      "region": "関西",
+      "type": "event",
+      "url": "https://x.com/hankyu_event/status/2117850164149047360",
+      "source_url": "https://x.com/hankyu_event/status/2117850164149047360",
+      "note": "阪急うめだ本店の文具イベント。最終日は17:00終了。出店ブランド等の詳細は後日公開予定。"
+    },
+    {
       "id": "california-pen-show-2027",
       "title": "California Pen Show 2027",
       "start": "2027-02-18",
@@ -406,6 +406,20 @@
       "url": "https://www.590and.co/blog/2026/12/17/100448",
       "source_url": "https://x.com/590_co/status/2133368958937927897",
       "note": "神戸の文具店590&Co.の出張販売。12:00〜15:00は事前予約制、15:00〜18:00はフリータイム。"
+    },
+    {
+      "id": "a-space-walk-2027-fukuoka",
+      "title": "A Space Walk 2027 FUKUOKA(宇宙遊泳 福岡)",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "place": "福岡ファッションビル 7階大ホール(福岡・博多)",
+      "country": "JP",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "type": "event",
+      "url": "https://x.com/TonoandLims/status/2128081951110398255",
+      "source_url": "https://x.com/TonoandLims/status/2128081951110398255",
+      "note": "Tono & Lims主催の万年筆・インクイベント。2026年12月1日時点の公式スケジュールによる。"
     },
     {
       "id": "london-spring-pen-show-2027",
