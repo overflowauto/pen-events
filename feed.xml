@@ -5,7 +5,7 @@
 <link>https://github.com/overflowauto/pen-events</link>
 <description>万年筆・文具関連の開催中・開催予定イベント(試験運用)。pubDate は開催開始日。</description>
 <language>ja</language>
-<lastBuildDate>Sat, 19 Dec 2026 07:29:56 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:28:39 +0900</lastBuildDate>
 <item>
 <title>文具女子博2026(2026-12-16〜2026-12-20)</title>
 <link>https://bungujoshi.com/event/bungujoshi2026/</link>
@@ -37,14 +37,6 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
 <category>workshop</category>
 <description>2026-12-18 〜 2026-12-20 / 上野文具 本店(栃木・宇都宮) / 本店限定。パーツを選んでカヴェコ スポーツの万年筆を組み立てられる。5170円〜。</description>
-</item>
-<item>
-<title>セーラー インク工房(アンコーラ銀座本店)(2026-12-19)</title>
-<link>https://sailor.co.jp/event/ancora_20261219/</link>
-<guid isPermaLink="false">sailor-ink-kobo-ancora-ginza-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
-<category>workshop</category>
-<description>2026-12-19 / アンコーラ銀座本店(東京・銀座) / インクブレンダー石丸治氏によるオリジナルインク調合イベント。電話予約制。過去作成インクのリピートオーダー会も同時実施。</description>
 </item>
 <item>
 <title>A Space Walk 2026 Winter TOKYO - Christmas Party -(宇宙遊泳クリパ)(2026-12-19〜2026-12-20)</title>
@@ -215,6 +207,14 @@
 <description>2027-02-12 〜 2027-02-14 / KIITO(兵庫・神戸) / 紙もの・文房具の作り手が集まるイベント。ガラスペンとインクの出展もあり。</description>
 </item>
 <item>
+<title>阪急 文具の博覧会2027(2027-02-16〜2027-02-21)</title>
+<link>https://x.com/hankyu_event/status/2117850164149047360</link>
+<guid isPermaLink="false">hankyu-bungu-hakurankai-2027</guid>
+<pubDate>Tue, 16 Feb 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-02-16 〜 2027-02-21 / 阪急うめだ本店 9階 催場・10階 スークパーク・スークイベント(大阪・梅田) / 阪急うめだ本店の文具イベント。最終日は17:00終了。出店ブランド等の詳細は後日公開予定。</description>
+</item>
+<item>
 <title>California Pen Show 2027(2027-02-18〜2027-02-21)</title>
 <link>https://www.capenshow.com/</link>
 <guid isPermaLink="false">california-pen-show-2027</guid>
@@ -237,6 +237,14 @@
 <pubDate>Tue, 23 Feb 2027 00:00:00 +0900</pubDate>
 <category>sale</category>
 <description>2027-02-23 / マルマルビル 2F(香川・高松市栗林町) / 神戸の文具店590&amp;Co.の出張販売。12:00〜15:00は事前予約制、15:00〜18:00はフリータイム。</description>
+</item>
+<item>
+<title>A Space Walk 2027 FUKUOKA(宇宙遊泳 福岡)(2027-02-28)</title>
+<link>https://x.com/TonoandLims/status/2128081951110398255</link>
+<guid isPermaLink="false">a-space-walk-2027-fukuoka</guid>
+<pubDate>Sun, 28 Feb 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-02-28 / 福岡ファッションビル 7階大ホール(福岡・博多) / Tono &amp; Lims主催の万年筆・インクイベント。2026年12月1日時点の公式スケジュールによる。</description>
 </item>
 <item>
 <title>London Spring Pen Show 2027(2027-02-28)</title>
