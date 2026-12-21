@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-21T10:45:51+09:00",
+  "updated_at": "2026-12-22T07:26:18+09:00",
   "events": [
-    {
-      "id": "paraglass-herbin-2026-general-sale",
-      "title": "paraglass for HERBIN(ガラスペン3色)一般発売",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "place": "取扱店・通販(詳細は公式)",
-      "country": "JP",
-      "prefecture": null,
-      "region": null,
-      "type": "release",
-      "url": "https://prtimes.jp/main/html/rd/p/000000012.000177284.html",
-      "source_url": null,
-      "note": "文具女子博で先行発売された後、12/21から一般発売。クオバディス・ジャパンの発表による。"
-    },
     {
       "id": "hirakata-tsite-bungu-ichi-2026",
       "title": "第5回 好きが集まる。文具市",
