@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:28:28+09:00",
+  "updated_at": "2026-12-24T07:24:21+09:00",
   "events": [
     {
       "id": "hirakata-tsite-bungu-ichi-2026",
@@ -58,6 +58,20 @@
       "note": "萬年筆研究会【WAGNER】主催。10:00〜16:30。入場料は16歳以上2000円、16歳未満は無料。WAGNER会員でなくても参加・出展できる一日限りの催し。"
     },
     {
+      "id": "bungu-biyori-kami-biyori-2027",
+      "title": "文具日和、紙日和。2027",
+      "start": "2027-01-05",
+      "end": "2027-02-14",
+      "place": "文具館タキザワ長岡店 2F BUNGU LAB スペース(新潟・長岡)",
+      "country": "JP",
+      "prefecture": "新潟県",
+      "region": "中部",
+      "type": "event",
+      "url": "https://x.com/bungu_takizawa/status/2135336150504202254",
+      "source_url": "https://x.com/bungu_takizawa/status/2135336150504202254",
+      "note": "文具館タキザワ長岡店で開催される文具・紙ものイベント。10名の作家・ブランドが参加。"
+    },
+    {
       "id": "pellepenna-clinic-2027-01",
       "title": "PellePenna ペンクリニック(なんばパークス)",
       "start": "2027-01-09",
@@ -112,6 +126,20 @@
       "url": "https://kobe-nagasawa.co.jp/event-list/nagasawa-penfestival/",
       "source_url": null,
       "note": "入場無料。10:00〜17:00(最終日は16:00まで)。工房楔の販売会は事前抽選(受付終了)。"
+    },
+    {
+      "id": "online-bungujoshi-2027-winter",
+      "title": "オンライン文具女子博 カラフル文具セレブレーション",
+      "start": "2027-01-13",
+      "end": "2027-01-25",
+      "place": "オンライン(文具女子博オンラインショップ)",
+      "country": "JP",
+      "prefecture": null,
+      "region": null,
+      "type": "event",
+      "url": "https://bungujoshi.com/event/online_2027winter/",
+      "source_url": "https://x.com/Tohkin_2000/status/2135644433341419894",
+      "note": "1/13 12:00〜1/25 18:00開催。チケット不要。1/7には公式Instagramで「文具女子博Live!」も配信予定。"
     },
     {
       "id": "nagoya-kurita-pilot-clinic-2027-01",
@@ -448,6 +476,20 @@
       "url": "https://kamihaku.jp/kami-blog/kami-blog-991779/",
       "source_url": null,
       "note": "9:00〜17:00(14日は16:00まで)。"
+    },
+    {
+      "id": "okazaki-bungu-creator-haku-2027",
+      "title": "おかざき文具・クリエイター博2027",
+      "start": "2027-03-19",
+      "end": "2027-03-20",
+      "place": "岡崎中央総合公園 体育館(愛知・岡崎)",
+      "country": "JP",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "type": "event",
+      "url": "https://note.com/pens_alley_2014/n/n695d206595ab",
+      "source_url": "https://x.com/okzk_bungu/status/2135627286628200485",
+      "note": "ペンズアレイタケウチ主催。出展者100組超を予定。3/19は10:00〜18:00、3/20は10:00〜16:00。"
     },
     {
       "id": "bungu-jihen-sendai-2027",
