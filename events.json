@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-24T07:24:21+09:00",
+  "updated_at": "2026-12-25T07:23:25+09:00",
   "events": [
+    {
+      "id": "hands-nagoya-stamp-marche-2026",
+      "title": "スタンプマルシェ(ハンズ名古屋店)",
+      "start": "2026-12-12",
+      "end": "2027-01-11",
+      "place": "ハンズ名古屋店 6F 文具日和(愛知・名古屋)",
+      "country": "JP",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "type": "event",
+      "url": "https://nagoya.hands.net/sp/event/detail.html?post=8124",
+      "source_url": "https://x.com/Hands_Nagoya/status/2135182199108608334",
+      "note": "人気作家総勢27名のスタンプや文具雑貨を販売。"
+    },
+    {
+      "id": "parker-meridian-cafe-tokyo-2026",
+      "title": "PARKER Meridian × dotcom space Tokyo(MERIDIAN Café)",
+      "start": "2026-12-18",
+      "end": "2026-12-25",
+      "place": "dotcom space Tokyo(東京・原宿)",
+      "country": "JP",
+      "prefecture": "東京都",
+      "region": "関東",
+      "type": "event",
+      "url": "https://www.buntobi.com/articles/entry/event/023029/",
+      "source_url": "https://x.com/buntobi/status/2135963893885435944",
+      "note": "パーカー新コレクション「MERIDIAN」全13色の体験イベント。10:00〜18:30(L.O.18:00)。"
+    },
     {
       "id": "hirakata-tsite-bungu-ichi-2026",
       "title": "第5回 好きが集まる。文具市",
@@ -294,6 +322,20 @@
       "url": "https://sailor.co.jp/news/20261028/",
       "source_url": null,
       "note": "武生特殊鋼材の60層クラッド材によるダマスカス模様を採用した21金ペン先モデル。"
+    },
+    {
+      "id": "platinum-3776-century-v2-2027",
+      "title": "プラチナ万年筆「#3776 センチュリー Ver.2.0」一般販売",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "place": "全国のプラチナ万年筆製品取扱販売店",
+      "country": "JP",
+      "prefecture": null,
+      "region": null,
+      "type": "release",
+      "url": "https://www.platinum-pen.co.jp/news/13625/",
+      "source_url": null,
+      "note": "発売15周年記念のフルリニューアルモデル。スリップシール機構性能50%向上、クリップ・ペン先刻印刷新。4色展開(ゴールド66,000円・ロジウム69,300円)。2/1はF・Mのみ、全字幅は4/1予定。"
     },
     {
       "id": "stas-mokujiku-hikkigu-fair-2027",
