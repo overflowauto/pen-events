@@ -5,7 +5,7 @@
 <link>https://github.com/overflowauto/pen-events</link>
 <description>万年筆・文具関連の開催中・開催予定イベント(試験運用)。pubDate は開催開始日。</description>
 <language>ja</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:23:25 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 07:27:28 +0900</lastBuildDate>
 <item>
 <title>スタンプマルシェ(ハンズ名古屋店)(2026-12-12〜2027-01-11)</title>
 <link>https://nagoya.hands.net/sp/event/detail.html?post=8124</link>
@@ -13,14 +13,6 @@
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2026-12-12 〜 2027-01-11 / ハンズ名古屋店 6F 文具日和(愛知・名古屋) / 人気作家総勢27名のスタンプや文具雑貨を販売。</description>
-</item>
-<item>
-<title>PARKER Meridian × dotcom space Tokyo(MERIDIAN Café)(2026-12-18〜2026-12-25)</title>
-<link>https://www.buntobi.com/articles/entry/event/023029/</link>
-<guid isPermaLink="false">parker-meridian-cafe-tokyo-2026</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-<category>event</category>
-<description>2026-12-18 〜 2026-12-25 / dotcom space Tokyo(東京・原宿) / パーカー新コレクション「MERIDIAN」全13色の体験イベント。10:00〜18:30(L.O.18:00)。</description>
 </item>
 <item>
 <title>第5回 好きが集まる。文具市(2026-12-23〜2027-01-04)</title>
@@ -101,6 +93,14 @@
 <pubDate>Wed, 13 Jan 2027 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2027-01-13 〜 2027-01-25 / オンライン(文具女子博オンラインショップ) / 1/13 12:00〜1/25 18:00開催。チケット不要。1/7には公式Instagramで「文具女子博Live!」も配信予定。</description>
+</item>
+<item>
+<title>スタンプステーション POP UP at CARTOLERIA沖縄店(2027-01-14〜2027-03-01)</title>
+<link>https://x.com/stas_stamp_sta/status/2136396972622008614</link>
+<guid isPermaLink="false">stamp-station-cartoleria-okinawa-2027</guid>
+<pubDate>Thu, 14 Jan 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-01-14 〜 2027-03-01 / CARTOLERIA沖縄店 パレットくもじ(沖縄・那覇) / 入場無料。前期(1/14〜1/25)と後期(1/28〜3/1)の2期に分けて人気作家のスタンプや紙製品を展開。</description>
 </item>
 <item>
 <title>パイロット ペンクリニック(栗田商会 名古屋店)(2027-01-15〜2027-01-16)</title>
@@ -207,6 +207,14 @@
 <description>2027-02-03 〜 2027-02-23 / 日本橋三越本店 STAs -STATIONERY STATION-店内(東京) / 三越文具祭り2027に先駆けた別枠開催。木軸ペンの職人や作家が来場。10:00〜19:00。</description>
 </item>
 <item>
+<title>出張！ntさん in 石丸文行堂本店(万年筆販売イベント)(2027-02-06〜2027-02-07)</title>
+<link>https://www.ishimaru-bun.co.jp/202612_event_ntsan/</link>
+<guid isPermaLink="false">ishimaru-bun-nt-nagasaki-2027-02</guid>
+<pubDate>Sat, 06 Feb 2027 00:00:00 +0900</pubDate>
+<category>sale</category>
+<description>2027-02-06 〜 2027-02-07 / 石丸文行堂 本店3階(長崎・長崎市) / 九州初開催。2/6は10:30〜18:30、2/7は10:30〜17:00。予約不要・入場無料。長崎美景の展示・試し書きも同時開催。</description>
+</item>
+<item>
 <title>紙博 in 神戸 vol.4(2027-02-12〜2027-02-14)</title>
 <link>https://kamihaku.jp/kami-blog/kami-blog-991779/</link>
 <guid isPermaLink="false">kamihaku-kobe-2027</guid>
@@ -309,6 +317,14 @@
 <pubDate>Fri, 19 Mar 2027 00:00:00 +0900</pubDate>
 <category>event</category>
 <description>2027-03-19 〜 2027-03-20 / 岡崎中央総合公園 体育館(愛知・岡崎) / ペンズアレイタケウチ主催。出展者100組超を予定。3/19は10:00〜18:00、3/20は10:00〜16:00。</description>
+</item>
+<item>
+<title>紙博 in 仙台 vol.3(2027-04-10〜2027-04-11)</title>
+<link>https://tegamisha.com/news/news-8304-2/</link>
+<guid isPermaLink="false">kamihaku-sendai-2027</guid>
+<pubDate>Sat, 10 Apr 2027 00:00:00 +0900</pubDate>
+<category>event</category>
+<description>2027-04-10 〜 2027-04-11 / 産業見本市会館 サンフェスタ イベントホール(宮城・仙台) / 10:00〜17:00。紙博10周年・上半期開催の仙台会場。海外8組を含む総勢70組以上の作り手が出展。</description>
 </item>
 <item>
 <title>文具事変 in 仙台 2027(2027-04-24〜2027-04-25)</title>
