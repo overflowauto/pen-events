@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:23:25+09:00",
+  "updated_at": "2026-12-26T07:27:28+09:00",
   "events": [
     {
       "id": "hands-nagoya-stamp-marche-2026",
@@ -14,20 +14,6 @@
       "url": "https://nagoya.hands.net/sp/event/detail.html?post=8124",
       "source_url": "https://x.com/Hands_Nagoya/status/2135182199108608334",
       "note": "人気作家総勢27名のスタンプや文具雑貨を販売。"
-    },
-    {
-      "id": "parker-meridian-cafe-tokyo-2026",
-      "title": "PARKER Meridian × dotcom space Tokyo(MERIDIAN Café)",
-      "start": "2026-12-18",
-      "end": "2026-12-25",
-      "place": "dotcom space Tokyo(東京・原宿)",
-      "country": "JP",
-      "prefecture": "東京都",
-      "region": "関東",
-      "type": "event",
-      "url": "https://www.buntobi.com/articles/entry/event/023029/",
-      "source_url": "https://x.com/buntobi/status/2135963893885435944",
-      "note": "パーカー新コレクション「MERIDIAN」全13色の体験イベント。10:00〜18:30(L.O.18:00)。"
     },
     {
       "id": "hirakata-tsite-bungu-ichi-2026",
@@ -168,6 +154,20 @@
       "url": "https://bungujoshi.com/event/online_2027winter/",
       "source_url": "https://x.com/Tohkin_2000/status/2135644433341419894",
       "note": "1/13 12:00〜1/25 18:00開催。チケット不要。1/7には公式Instagramで「文具女子博Live!」も配信予定。"
+    },
+    {
+      "id": "stamp-station-cartoleria-okinawa-2027",
+      "title": "スタンプステーション POP UP at CARTOLERIA沖縄店",
+      "start": "2027-01-14",
+      "end": "2027-03-01",
+      "place": "CARTOLERIA沖縄店 パレットくもじ(沖縄・那覇)",
+      "country": "JP",
+      "prefecture": "沖縄県",
+      "region": "九州・沖縄",
+      "type": "event",
+      "url": "https://x.com/stas_stamp_sta/status/2136396972622008614",
+      "source_url": "https://x.com/stas_stamp_sta/status/2136396972622008614",
+      "note": "入場無料。前期(1/14〜1/25)と後期(1/28〜3/1)の2期に分けて人気作家のスタンプや紙製品を展開。"
     },
     {
       "id": "nagoya-kurita-pilot-clinic-2027-01",
@@ -352,6 +352,20 @@
       "note": "三越文具祭り2027に先駆けた別枠開催。木軸ペンの職人や作家が来場。10:00〜19:00。"
     },
     {
+      "id": "ishimaru-bun-nt-nagasaki-2027-02",
+      "title": "出張！ntさん in 石丸文行堂本店(万年筆販売イベント)",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "place": "石丸文行堂 本店3階(長崎・長崎市)",
+      "country": "JP",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "type": "sale",
+      "url": "https://www.ishimaru-bun.co.jp/202612_event_ntsan/",
+      "source_url": "https://x.com/enu_tea/status/2136325282575630617",
+      "note": "九州初開催。2/6は10:30〜18:30、2/7は10:30〜17:00。予約不要・入場無料。長崎美景の展示・試し書きも同時開催。"
+    },
+    {
       "id": "kamihaku-kobe-2027",
       "title": "紙博 in 神戸 vol.4",
       "start": "2027-02-12",
@@ -532,6 +546,20 @@
       "url": "https://note.com/pens_alley_2014/n/n695d206595ab",
       "source_url": "https://x.com/okzk_bungu/status/2135627286628200485",
       "note": "ペンズアレイタケウチ主催。出展者100組超を予定。3/19は10:00〜18:00、3/20は10:00〜16:00。"
+    },
+    {
+      "id": "kamihaku-sendai-2027",
+      "title": "紙博 in 仙台 vol.3",
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "place": "産業見本市会館 サンフェスタ イベントホール(宮城・仙台)",
+      "country": "JP",
+      "prefecture": "宮城県",
+      "region": "東北",
+      "type": "event",
+      "url": "https://tegamisha.com/news/news-8304-2/",
+      "source_url": null,
+      "note": "10:00〜17:00。紙博10周年・上半期開催の仙台会場。海外8組を含む総勢70組以上の作り手が出展。"
     },
     {
       "id": "bungu-jihen-sendai-2027",
