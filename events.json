@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:35:00+09:00",
+  "updated_at": "2026-12-29T07:30:00+09:00",
   "events": [
     {
       "id": "hands-nagoya-stamp-marche-2026",
@@ -98,6 +98,20 @@
       "url": "https://thenibshaper.com/cat/penclinic/",
       "source_url": null,
       "note": "The Nib Shaperのスケジュールに掲載。申し込みは店舗へ。"
+    },
+    {
+      "id": "daikanyama-tsutaya-carandache-849-custom-2027-01",
+      "title": "CARAN D'ACHE 849カスタマイズイベント(代官山 蔦屋書店)",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "place": "代官山 蔦屋書店 3号館1階 文具フロア(東京・代官山)",
+      "country": "JP",
+      "prefecture": "東京都",
+      "region": "関東",
+      "type": "event",
+      "url": "https://store.tsite.jp/daikanyama/event/stationery/58930-1636251227.html",
+      "source_url": "https://x.com/DT_stylo/status/2137123551035756921",
+      "note": "カランダッシュ849ボールペン・ペンシルを21色の軸とパーツでカスタム。イベント新色・店舗限定柄あり。予約不要、9,570円〜。"
     },
     {
       "id": "nagasawa-pen-festival-2027",
