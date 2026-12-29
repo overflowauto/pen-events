@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:30:00+09:00",
+  "updated_at": "2026-12-30T07:35:00+09:00",
   "events": [
     {
       "id": "hands-nagoya-stamp-marche-2026",
@@ -30,18 +30,18 @@
       "note": "過去最多58のメーカー・ショップが出店。1/1は全館休館。10:00〜18:00。"
     },
     {
-      "id": "toshiwasure-senpitsu-goho-ten-2026",
-      "title": "年忘れ泉筆五宝展2026",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "place": "国際ファッションセンター KFC Hall & Rooms 10F Room10A(東京・両国)",
+      "id": "maruzen-marunouchi-iroasobi-2026-27",
+      "title": "書活【いろあそび】in 丸の内 26-27",
+      "start": "2026-12-23",
+      "end": "2027-01-12",
+      "place": "丸善 丸の内本店 4階 文具売場",
       "country": "JP",
       "prefecture": "東京都",
       "region": "関東",
       "type": "event",
-      "url": "https://pelikan.livedoor.biz/archives/2026-12-29.html",
-      "source_url": null,
-      "note": "萬年筆研究会【WAGNER】主催。10:00〜16:30。入場料は16歳以上2000円、16歳未満は無料。WAGNER会員でなくても参加・出展できる一日限りの催し。"
+      "url": "https://honto.jp/store/news/detail_041000137564.html",
+      "source_url": "https://x.com/maruzen_maruhon/status/2137822341803712960",
+      "note": "インクやスタンプなど色をテーマにした文具イベント。最終日は15時まで"
     },
     {
       "id": "bungu-biyori-kami-biyori-2027",
