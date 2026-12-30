@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:35:00+09:00",
+  "updated_at": "2026-12-31T07:35:00+09:00",
   "events": [
     {
       "id": "hands-nagoya-stamp-marche-2026",
@@ -56,6 +56,20 @@
       "url": "https://x.com/bungu_takizawa/status/2135336150504202254",
       "source_url": "https://x.com/bungu_takizawa/status/2135336150504202254",
       "note": "文具館タキザワ長岡店で開催される文具・紙ものイベント。10名の作家・ブランドが参加。"
+    },
+    {
+      "id": "angers-kawaramachi-oeda-kappan-fair-2027",
+      "title": "大枝活版室フェア(アンジェ河原町店)",
+      "start": "2027-01-08",
+      "end": "2027-01-31",
+      "place": "アンジェ河原町店 1F(京都・河原町)",
+      "country": "JP",
+      "prefecture": "京都府",
+      "region": "関西",
+      "type": "event",
+      "url": "https://x.com/oeda_kappan/status/2137446346127028405",
+      "source_url": "https://x.com/angers_kyoto/status/2138096055174774839",
+      "note": "活版印刷の紙ものを販売。紙・印刷・インクで遊ぶワークショップ「JOURNAL JAM」も開催。"
     },
     {
       "id": "pellepenna-clinic-2027-01",
